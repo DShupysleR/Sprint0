@@ -1,0 +1,54 @@
+/* Exercici 2: Donar estil a les llistes
+
+🔁 Reutilitza
+
+L'exercici "Els meus hobbies".
+Requisits
+
+    » Afegir un color de fons a cada secció.
+    » Posar espais interiors i exteriors.
+    » Afegir una vora a les llistes.
+    » Ressaltar els títols.
+
+Conceptes
+
+    » margin
+    » padding
+    » border
+    » font-weight
+
+*/
+
+section {
+    width: 500px;
+    padding: 50px;
+    margin: 20px;
+}
+
+#hobbies {
+    background-color: aquamarine;
+}
+
+#movies {
+    background-color: cadetblue;
+}
+
+ul {
+    border: 15px solid indigo;
+    margin: 20px;
+    padding: 50px;
+    width: 100px;
+}
+
+ol {
+    border: 10px solid greenyellow;
+    margin: 20px;
+    padding: 50px;
+    width: 300px;
+    font-weight: bold;
+}
+
+#message {
+    visibility: hidden;
+}
+

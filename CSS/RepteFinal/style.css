@@ -1,0 +1,176 @@
+/* Repte final: Web d'una acadèmia
+
+🔁 Reutilitza
+
+La web creada a HTML.
+
+Requisits
+
+La web ha de tenir:
+
+    » Barra de navegació.
+    » Capçalera principal.
+    » Seccions diferenciades.
+    » Taules de preus.
+    » Formulari de contacte.
+    » Colors coherents.
+    » Botons amb efectes hover.
+
+Conceptes treballats
+
+    » Box Model
+    » Flexbox
+    » Pseudoclasses
+    » Organització del CSS
+
+*/
+
+/* Reglas generales del doc */
+ * {
+  box-sizing: border-box;
+}
+
+/* Barra de navegacion */
+
+.navbar ul {
+    list-style: none;
+    background-color: #054d99;
+    display: flex;
+    flex-direction: row;
+    padding: 0px;
+    margin: 0px;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.3), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+    justify-content: space-evenly;
+}
+
+.button a {
+    display: block;
+    color: white;
+    padding: 14px 16px;
+    text-decoration: none;
+    font-weight: bolder;
+    border-radius: 10px;
+}
+
+.button a:hover {
+    background-color: white;
+    border-radius: 10px;
+    color: #b71e20;
+    font-weight: bolder;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.3), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+
+}
+
+/* contenido */
+
+body {
+    font-family: 'Courier New', Courier, monospace;
+    text-align: center;
+}
+
+h1 {
+    padding: 30px;
+    margin: 30px;
+    text-align: center;
+    border: 0;
+    border-style: solid;
+
+}
+
+#who {
+    padding: 30px;
+    margin-left: auto;
+    margin-right: auto;
+    max-width: 650px;
+    text-align: center;
+    border: 4px black;
+    border-style: solid;
+
+}
+
+#courses{
+    margin-top: 100px;
+}
+.course-type1 {
+    list-style-position: inside;
+    display: flex;
+    padding: 30px;
+    margin-left: auto;
+    margin-right: auto;
+    max-width: 650px;
+    text-align: justify;
+    border: 0;
+    flex-direction: column;
+}
+.course-type2 {
+    display: flex;
+    padding: 30px;
+    margin-left: auto;
+    margin-right: auto;
+    max-width: 650px;
+    text-align: justify;
+    border: 4px black;
+    border-style: dotted;
+}
+.course-type {
+    display: flex;
+    padding: 30px;
+    margin-left: auto;
+    margin-right: auto;
+    max-width: 650px;
+    text-align: center;
+    border: 4px black;
+    border-style: dotted;
+}
+.course-type__child {
+    display: flex;
+    padding: 30px;
+    margin-left: auto;
+    margin-right: auto;
+    max-width: 650px;
+    text-align: center;
+    border: 4px black;
+    border-style: solid;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* Para poner la galeria horizontal */
+
+div.gallery {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+}
+
+div.gallery-item {
+    margin: 5px;
+    border: 1px solid #ccc;
+    width: 180px;
+}
+
+div.gallery-item:hover {
+    border: 1px solid #777;
+}
+
+div.gallery-item img {
+    width: 100%;
+    height: auto;
+}
+
+div.gallery-item div.desc {
+    padding: 15px;
+    text-align: center;
+}

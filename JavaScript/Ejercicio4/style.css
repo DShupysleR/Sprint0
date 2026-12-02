@@ -1,0 +1,73 @@
+/* Exercici 4: Millorar la carta del restaurant
+
+🔁 Reutilitza
+
+La carta creada en HTML.
+Requisits
+
+    » Aplicar colors a l'encapçalament.
+    » Afegir vores a la taula.
+    » Centrar el text.
+    » Augmentar l'espai interior de les cel·les.
+    » Assignar classes a algunes files i donar-los un estil diferent.
+
+Conceptes
+
+    » Selectors d'etiqueta (table, th, td)
+    » Selectors de classe
+    » Vores
+    » Colors
+    » Espai interior (padding)
+    » Alineació de text (text-align)
+
+*/
+
+table {
+    font-family: arial, sans-serif;
+    border-collapse: collapse;
+    width: 100%;
+}
+
+td, th {
+    border: 1px solid hotpink;
+    padding: 8px;
+}
+
+tr:nth-child(even) {
+    background-color: hotpink;
+    color: white
+}
+
+body {
+    background-color: white;
+    color: hotpink;
+}
+
+div {
+    border: 15px solid hotpink;
+    padding: 50px;
+    margin: 75px;
+    border-radius: 15px;
+    text-align: center;
+}
+
+img {
+    display: block;
+    margin: auto;
+    width: 50%;
+    border: 15px solid hotpink;
+    padding: 50px;
+    border-radius: 50%;
+
+}
+
+td, th {
+    text-align: center;
+    padding: 20px;
+}
+
+.Vegan {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-style: italic;
+    font-weight: bolder;
+}

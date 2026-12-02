@@ -1,0 +1,42 @@
+/*Exercici 1: Els meus primers estils
+
+🔁 Reutilitza
+
+La pàgina creada a "La meva primera pàgina web".
+
+Requisits
+
+    » Canviar el color del títol principal.
+    » Modificar el tipus de lletra.
+    » Augmentar la mida del títol.
+    » Canviar el color de fons de la pàgina.
+    » Centrar el títol principal.
+
+Conceptes
+
+    » color
+    » background-color
+    » font-family
+    » font-size
+    » text-align
+
+*/
+
+body {
+    background-color: cornsilk;
+}
+
+h1 {
+    color: blue;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: x-large;
+    text-align: center;
+}
+
+p {
+    color: darkmagenta;
+    margin-left: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+

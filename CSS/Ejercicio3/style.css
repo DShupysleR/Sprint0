@@ -1,0 +1,64 @@
+/* Exercici 3: Guia turística atractiva
+
+🔁 Reutilitza
+
+La Guia turística d'una ciutat.
+Requisits
+
+    » Afegir una capçalera amb color de fons.
+    » Ajustar l'amplada de les imatges.
+    » Arrodonir les cantonades de les imatges.
+    » Afegir espai entre seccions.
+    » Aplicar una paleta de colors coherent.
+
+Conceptes
+
+    » width
+    » border-radius
+    » margin
+    » padding
+    » Colors
+
+*/
+body {
+    background-color: lightskyblue;
+}
+
+.header {
+    width: 60%;
+    color: black;
+    border-radius: 25px;
+    text-align: center;
+    background-color: cornsilk;
+    border: 15px solid yellowgreen;
+    padding: 50px;
+    margin: 120px;
+    letter-spacing: 8px;
+    font-size: xx-large;
+    font-family: 'Lucida Grande';
+}
+img {
+    border-radius: 25px;
+    max-width: 100%;
+    height: auto;
+
+}
+section {
+    font-family: "Lucida Serif";
+    border-radius: 25px;
+    width: 60%;
+    color: black;
+    text-align: center;
+    background-color: cornsilk;
+    border: 15px solid yellowgreen;
+    padding: 50px;
+    margin: 120px;
+    font-size: large;
+    font-family: 'Lucida Grande';
+}
+
+p {
+    text-align: justify;
+    font-size: large;
+    font-family: 'Lucida Grande';
+}

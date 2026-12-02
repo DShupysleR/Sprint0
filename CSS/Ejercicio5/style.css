@@ -1,0 +1,102 @@
+/* Exercici 5: Portafolis personal responsive
+
+🔁 Reutilitza
+
+El portafolis de l'exercici d'HTML.
+Requisits
+
+    » Crear una capçalera amb foto i informació.
+    » Organitzar les seccions utilitzant Flexbox.
+    » Mostrar els projectes en forma de targetes.
+    » Afegir efectes en passar el ratolí.
+    » Fer que la pàgina s'adapti correctament a pantalles petites.
+
+Conceptes
+
+    » display: flex
+    » justify-content
+    » align-items
+    » gap
+    » hover
+    » flex-wrap
+
+*/
+
+.header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 30px;
+    border: 10px double darkcyan;
+    padding: 25px;
+    width: 85%;
+    text-align: center;
+}
+
+h1 {
+    text-align: center;
+}
+
+section {
+    display: flex;
+    box-shadow: 0 4px 8px 0 rgba(0,0,0,0.2);
+    margin: 30px;
+    border: 10px solid darkcyan;
+    border-radius: 20px;
+    padding: 25px;
+    width: 85%;
+    font-size: medium;
+    
+}
+
+.AboutMe, .Contact, .Projects {
+    flex-direction: column;
+    justify-content: center;
+}
+
+table {
+    border-collapse: collapse;
+}
+
+td, th {
+    border: 2px dotted;
+    padding: 5px;
+}
+
+.portrait {
+  box-shadow: 0 4px 8px 0 rgba(0,0,0,0.2);
+  max-width: 250px;
+  border-radius: 20px;
+  margin: 20px;
+  padding: 10px;
+}
+
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.card {
+  /* Add shadows to create the "card" effect */
+  box-shadow: 0 4px 8px 0 rgba(0,0,0,0.2);
+  transition: 0.3s;
+  max-width: 20%;
+  margin: auto;
+  text-align: center;
+  font-family: arial;
+  border-radius: 20px;
+}
+
+/* On mouse-over, add a deeper shadow */
+.card:hover {
+  box-shadow: 0 8px 16px 0 rgba(0,0,0,0.2);
+}
+
+/* Add some padding inside the card container */
+.container {
+  padding: 2px 16px;
+}
+
+.Knowledge {
+    gap: 50px;
+}
